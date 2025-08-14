@@ -1,0 +1,161 @@
+/* Reset sederhana */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Header */
+header {
+  background: #004aad;
+  color: white;
+  padding: 20px 0;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin-top: 10px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Tombol Mode */
+#toggleModeBtn {
+  margin-top: 10px;
+  background: white;
+  color: #004aad;
+  padding: 5px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#toggleModeBtn:hover {
+  background: #ddd;
+}
+
+/* Hero Section */
+.hero {
+  background: url('smk.jpg') no-repeat center center/cover;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero .btn {
+  background: #ffcc00;
+  padding: 10px 20px;
+  margin-top: 20px;
+  display: inline-block;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Content Sections */
+.content {
+  padding: 40px 0;
+  background-color: white;
+}
+
+.content.gray {
+  background-color: #eaeaea;
+}
+
+.content h3 {
+  margin-bottom: 20px;
+}
+
+.content ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #aaa;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* Mode Gelap */
+.dark-mode {
+  background-color: #121212;
+  color: #eee;
+}
+
+.dark-mode header {
+  background: #1f1f1f;
+}
+
+.dark-mode nav ul li a {
+  color: #ffcc00;
+}
+
+.dark-mode .content {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .content.gray {
+  background-color: #2a2a2a;
+}
+
+.dark-mode footer {
+  background: #111;
+  color: #888;
+}
+
+.dark-mode #toggleModeBtn {
+  background: #ffcc00;
+  color: #000;
+}
+
+/* Transisi Halus */
+body, header, .content, footer {
+  transition: all 0.4s ease;
+}
+
+/* Jam di pojok kanan atas */
+#clock {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+}
+
+/* Mode gelap jam */
+.dark-mode #clock {
+  color: #ffcc00;
+}
+
